@@ -1,5 +1,4 @@
 package com.airtribe.learntrack.ui;
-
 import com.airtribe.learntrack.entity.*;
 import com.airtribe.learntrack.service.*;
 import com.airtribe.learntrack.util.IdGenerator;
