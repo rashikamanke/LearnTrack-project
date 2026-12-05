@@ -70,7 +70,7 @@ public class Main {
                         break;
 
                     case 4:
-                        System.out.print("Student ID: ");
+                        System.out.print("Student ID : ");
                         int sid = sc.nextInt();
 
                         System.out.print("Course ID: ");
